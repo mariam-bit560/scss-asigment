@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.main {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+  min-height: 100vh;
+  background-position: center;
+  background-size: cover;
+  font-family: Arial, Helvetica, sans-serif;
+  justify-content: center;
+  align-items: center;
+  padding: 70px;
+  background-image: url(./images/Frame\ \(1\).png);
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  max-width: 460px;
+  width: 100%;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: row;
+  gap: 14px;
+  flex-wrap: wrap;
+  max-width: 460px;
+}
+.buttons a {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  color: white;
+  text-decoration: none;
+  border: 1px solid white;
+  white-space: nowrap;
+  border-radius: 6px;
+  align-items: center;
+  padding: 18px 20px;
+  width: 220px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.right img {
+  width: 620px;
+  max-width: 100%;
+  height: auto;
+  margin-left: 100px;
+  margin-bottom: 30px;
+}
+
+.texts {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  color: white;
+}
+.texts h1 {
+  font-family: Impact, sans-serif;
+  font-size: 40px;
+  font-weight: normal;
+}
+.texts p {
+  font-size: 16px;
+  color: rgb(226, 200, 200);
+}
+
+.address {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  color: rgb(226, 200, 200);
+}/*# sourceMappingURL=style.css.map */

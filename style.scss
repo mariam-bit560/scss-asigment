@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+// variables
+$main-color: white;
+$text-color: rgb(226, 200, 200);
+$main-gap: 40px;
+
+// mixin
+@mixin flex($direction, $gap) {
+    display: flex;
+    flex-direction: $direction;
+    gap: $gap;
+}
+
+.main {
+    @include flex(row, $main-gap);
+
+    min-height: 100vh;
+    background-position: center;
+    background-size: cover;
+    font-family: Arial, Helvetica, sans-serif;
+    justify-content: center;
+    align-items: center;
+    padding: 70px;
+    background-image: url(./images/Frame\ \(1\).png); 
+}
+
+
+.left {
+    @include flex(column, 24px);
+    max-width: 460px;
+    width: 100%;
+}
+
+.buttons {@include flex(row, 14px);
+
+    flex-wrap: wrap;
+    max-width: 460px;
+
+    a{ 
+        @include flex(row, 20px);
+
+        color: $main-color;
+        text-decoration: none;
+        border: 1px solid $main-color;
+        white-space: nowrap;
+        border-radius: 6px;
+        align-items: center;
+        padding: 18px 20px;
+        width: 220px;
+        font-size: 13px;
+        font-weight: bold;
+    }
+}
+
+.right {
+    img {
+        width: 620px;
+        max-width: 100%;
+        height: auto;
+        margin-left: 100px;
+        margin-bottom: 30px;
+    }
+}
+
+
+.texts {
+    @include flex(column, 20px);
+    color: $main-color;
+
+    h1 {
+        font-family: Impact, sans-serif;
+        font-size: 40px;
+        font-weight: normal;
+    }
+
+        p {
+            font-size: 16px;
+            color: $text-color;
+        }
+    }
+
+
+.address {
+    @include flex(column, 5px);
+    color: $text-color;
+    
+}
